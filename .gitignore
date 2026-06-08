@@ -1,0 +1,17 @@
+# Scraped output
+ads_output/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+ads_metadata.csv
+ads_metadata.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
